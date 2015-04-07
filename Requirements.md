@@ -15,6 +15,7 @@ Thinking of a console UI, perhaps implemented in Haskell with [vty-ui](https://j
   - and/or around multiple filters
   - choose keys to render per-filter, i.e. so you can say "show me fields A and B when entry matches X=1 and Y=BAR"
   - optionally allow filters to auto-pin matches messages
+  - support nested queries etc, likely with "JSONPath" (Haskell implementation at [jspath](https://hackage.haskell.org/package/jspath)).
 
 - tailing
   - continuously read the tail of a file and apply filters to new data
