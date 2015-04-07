@@ -1,4 +1,4 @@
-I'm imagining a curses-style UI, but from what I can tell those are a pain to implement (oh god terminals are terrible).
+Thinking of a console UI, perhaps implemented in Haskell with [vty-ui](https://jtdaugherty.github.io/vty-ui/).
 
 - log formats
   - `{json}\n`
