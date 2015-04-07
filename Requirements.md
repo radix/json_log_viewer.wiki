@@ -8,7 +8,7 @@ Thinking of a console UI, perhaps implemented in Haskell with [vty-ui](https://j
   - etc
 
 - pinning
-  - interactive select a log entry to "pin", so that it remains on-screen. That is, when it would normally scroll off the top or bottom of the screen, it will instead remain on screen at the top or bottom positions.
+  - interactively select a log entry to "pin", so that it remains on-screen. That is, when it would normally scroll off the top or bottom of the screen, it will instead remain on screen at the top or bottom positions.
   - when multiple entries are pinned, they "stack", so that they maintain their order.
 
 - filters
