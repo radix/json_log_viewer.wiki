@@ -1,0 +1,20 @@
+I'm imagining a curses-style UI, but from what I can tell those are a pain to implement (oh god terminals are terrible).
+
+- log formats
+  - `{json}\n`
+  - `{json}\r\n`
+  - `RS+{json}*` a la https://tools.ietf.org/html/rfc7464
+  - `timestamp {json}\n`
+  - etc
+
+- pinning
+  - interactive select a log entry to "pin", so that it remains on-screen. That is, when it would normally scroll off the top or bottom of the screen, it will instead remain on screen at the top or bottom positions.
+  - when multiple entries are pinned, they "stack", so that they maintain their order.
+
+- filters
+  - and/or around multiple filters
+  - choose keys to render per-filter, i.e. so you can say "show me fields A and B when entry matches X=1 and Y=BAR"
+  - optionally allow filters to auto-pin matches messages
+
+- tailing
+  - continuously read the tail of a file and apply filters to new data
